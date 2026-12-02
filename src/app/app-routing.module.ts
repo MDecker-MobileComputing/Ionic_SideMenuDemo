@@ -2,14 +2,25 @@ import { NgModule } from '@angular/core';
 import { PreloadAllModules, RouterModule, Routes } from '@angular/router';
 
 const routes: Routes = [
-  {
-    path: 'home',
-    loadChildren: () => import('./home/home.module').then( m => m.HomePageModule)
-  },
+  /*
   {
     path: '',
-    redirectTo: 'home',
+    redirectTo: 'folder/Inbox',
     pathMatch: 'full'
+  },
+  */
+  {
+    path: '',
+    redirectTo: 'seite1',  // Oder eine andere Route
+    pathMatch: 'full'
+  },
+  {
+    path: 'folder/:folder',
+    loadChildren: () => import('./folder/folder.module').then( m => m.FolderPageModule)
+  },
+  {
+    path: 'seite1',
+    loadChildren: () => import('./seite1/seite1.module').then( m => m.Seite1PageModule)
   },
   {
     path: 'seite2',
@@ -22,13 +33,13 @@ const routes: Routes = [
   {
     path: 'ergebnis',
     loadChildren: () => import('./ergebnis/ergebnis.module').then( m => m.ErgebnisPageModule)
-  },
+  }
 ];
 
 @NgModule({
   imports: [
-    RouterModule.forRoot(routes, { preloadingStrategy: PreloadAllModules })
+    RouterModule.forRoot(routes, { preloadingStrategy: PreloadAllModules, bindToComponentInputs: true })
   ],
   exports: [RouterModule]
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}

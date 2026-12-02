@@ -1,10 +1,9 @@
-# Ionic-App "Menu-Demo" #
+# Ionic-App "Sidemenu-Demo" #
 
 <br>
 
 Diese Repository enthält ein [Ionic](https://ionicframework.com/)/Angular-Projekt für eine mobile App.
-Die App demonstriert Menü-Navigation, siehe v.a. die Datei [app.component.html](src/app/app.component.html)
-mit der Definition des Menüs.
+Die demonstriert die Verwendung der Projektvorlage `sidemenu`.
 
 <br>
 
@@ -14,7 +13,17 @@ mit der Definition des Menüs.
 
 <br>
 
-![Screenshot 1](screenshot_1.png)  ![Screenshot 2](screenshot_2.png)
+![Screenshot 1](screenshot_1.png)
+
+<br>
+
+Bei Klick auf das Hamburger-Icon wird das Menü eingeblendet.
+
+![Screenshot 2](screenshot_2.png)
+
+<br>
+
+Bei ausreichender Breite des Viewports (Darstellungsfläche) wird das Menü ständig auf der linken Seite angezeigt:
 
 ![Screenshot 3](screenshot_3.png)
 
