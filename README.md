@@ -3,7 +3,8 @@
 <br>
 
 Diese Repository enthält ein [Ionic](https://ionicframework.com/)/Angular-Projekt für eine mobile App.
-Die demonstriert die Verwendung der Projektvorlage `sidemenu`.
+Die App dient der Demonstration der Projektvorlage `sidemenu`, also der Implementierung einer
+Navigationsleiste, die ggf. dynamisch eingeblendet werden kann.
 
 <br>
 
@@ -17,7 +18,7 @@ Die demonstriert die Verwendung der Projektvorlage `sidemenu`.
 
 <br>
 
-Bei Klick auf das Hamburger-Icon wird das Menü eingeblendet.
+Bei Klick auf das "Hamburger"-Icon wird das Menü eingeblendet.
 
 ![Screenshot 2](screenshot_2.png)
 
