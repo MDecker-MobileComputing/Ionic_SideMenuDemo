@@ -38,13 +38,6 @@
             "scripts": []
           },
           "configurations": {
-            "github-pages": {
-              "baseHref": "https://mdecker-mobilecomputing.github.io/Ionic_SideMenuDemo",
-              "outputPath": {
-                "base": "docs",
-                "browser": ""
-              }
-            },
             "production": {
               "budgets": [
                 {
@@ -74,6 +67,13 @@
             },
             "ci": {
               "progress": false
+            },
+            "github-pages": {
+              "baseHref": "https://mdecker-mobilecomputing.github.io/Ionic_SideMenuDemo/",
+              "outputPath": {
+                "base": "docs",
+                "browser": ""
+              }
             }
           },
           "defaultConfiguration": "production"
