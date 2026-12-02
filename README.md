@@ -8,6 +8,18 @@ Navigationsleiste, die ggf. dynamisch eingeblendet werden kann.
 
 <br>
 
+## GitHub Pages ##
+
+Mit `baueFuerGitHubPages.bat` wird die App für GitHub Pages im Ordner `docs/` erzeugt.
+Der Inhalt dieses Ordners muss anschließend im Repository der GitHub-Pages-Seite
+veröffentlicht werden. In den Pages-Einstellungen muss dafür der Ordner `/docs`
+des verwendeten Branches als Quelle ausgewählt sein.
+
+Die `baseHref`-Adresse in `angular.json` muss zur veröffentlichten URL passen
+und mit einem `/` enden, damit JavaScript und Stylesheets korrekt geladen werden.
+
+<br>
+
 ----
 
 ## Screenshots ##
