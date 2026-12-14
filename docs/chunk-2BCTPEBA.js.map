@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "sources": [
+    "src/app/seite2/seite2.page.ts",
+    "src/app/seite2/seite2.page.html",
+    "src/app/seite2/seite2-routing.module.ts",
+    "src/app/seite2/seite2.module.ts"
+  ],
+  "sourcesContent": [
+    "import { Component } from '@angular/core';\r\n\r\n@Component({\r\n  selector: 'app-seite2',\r\n  templateUrl: './seite2.page.html',\r\n  styleUrls: ['./seite2.page.scss'],\r\n  standalone: false,\r\n})\r\nexport class Seite2Page{}\r\n",
+    "<ion-header [translucent]=\"true\">\r\n  <ion-toolbar>\r\n    <ion-buttons slot=\"start\">\r\n      <ion-menu-button></ion-menu-button>\r\n    </ion-buttons>\r\n    <ion-title>Seite 2</ion-title>\r\n  </ion-toolbar>\r\n</ion-header>\r\n\r\n<ion-content class=\"ion-padding\">\r\n\r\n  <ion-text color=\"secondary\">\r\n    <h1>Diese ist Seite 2.</h1>\r\n  </ion-text>\r\n\r\n  <ion-button routerLink=\"/ergebnis\"\r\n              routerDirection=\"forward\">Gehe zu Ergebnis-Seite</ion-button>\r\n\r\n</ion-content>\r\n\r\n\r\n",
+    "import { NgModule } from '@angular/core';\r\nimport { Routes, RouterModule } from '@angular/router';\r\n\r\nimport { Seite2Page } from './seite2.page';\r\n\r\nconst routes: Routes = [\r\n  {\r\n    path: '',\r\n    component: Seite2Page\r\n  }\r\n];\r\n\r\n@NgModule({\r\n  imports: [RouterModule.forChild(routes)],\r\n  exports: [RouterModule],\r\n})\r\nexport class Seite2PageRoutingModule {}\r\n",
+    "import { NgModule } from '@angular/core';\r\nimport { CommonModule } from '@angular/common';\r\nimport { FormsModule } from '@angular/forms';\r\n\r\nimport { IonicModule } from '@ionic/angular/lazy';\r\n\r\nimport { Seite2PageRoutingModule } from './seite2-routing.module';\r\n\r\nimport { Seite2Page } from './seite2.page';\r\n\r\n@NgModule({\r\n  imports: [\r\n    CommonModule,\r\n    FormsModule,\r\n    IonicModule,\r\n    Seite2PageRoutingModule\r\n  ],\r\n  declarations: [Seite2Page]\r\n})\r\nexport class Seite2PageModule {}\r\n"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAQM,IAAO,cAAP,MAAO,YAAU;;;mCAAV,aAAU;AAAA;4EAAV,aAAU,WAAA,CAAA,CAAA,YAAA,CAAA,GAAA,YAAA,OAAA,OAAA,IAAA,MAAA,GAAA,QAAA,CAAA,CAAA,GAAA,aAAA,GAAA,CAAA,QAAA,OAAA,GAAA,CAAA,GAAA,aAAA,GAAA,CAAA,SAAA,WAAA,GAAA,CAAA,cAAA,aAAA,mBAAA,SAAA,CAAA,GAAA,UAAA,SAAA,oBAAA,IAAA,KAAA;AAAA,MAAA,KAAA,GAAA;ACRvB,IAAA,yBAAA,GAAA,cAAA,CAAA,EAAiC,GAAA,aAAA,EAClB,GAAA,eAAA,CAAA;AAET,IAAA,oBAAA,GAAA,iBAAA;AACF,IAAA,uBAAA;AACA,IAAA,yBAAA,GAAA,WAAA;AAAW,IAAA,iBAAA,GAAA,SAAA;AAAO,IAAA,uBAAA,EAAY,EAClB;AAGhB,IAAA,yBAAA,GAAA,eAAA,CAAA,EAAiC,GAAA,YAAA,CAAA,EAEH,GAAA,IAAA;AACtB,IAAA,iBAAA,GAAA,oBAAA;AAAkB,IAAA,uBAAA,EAAK;AAG7B,IAAA,yBAAA,IAAA,cAAA,CAAA;AACsC,IAAA,iBAAA,IAAA,wBAAA;AAAsB,IAAA,uBAAA,EAAa;;;AAhB/D,IAAA,qBAAA,eAAA,IAAA;;;ADQN,IAAO,aAAP;;sEAAO,YAAU,CAAA;UANtB;uBACW,cAAY,YAGV,OAAK,UAAA,wgBAAA,QAAA,CAAA,sFAAA,EAAA,CAAA;;;;6EAEN,YAAU,EAAA,WAAA,cAAA,UAAA,iCAAA,YAAA,EAAA,CAAA;AAAA,GAAA;;;AEHvB,IAAM,SAAiB;EACrB;IACE,MAAM;IACN,WAAW;;;AAQT,IAAO,2BAAP,MAAO,yBAAuB;;;mCAAvB,0BAAuB;AAAA;wFAAvB,yBAAuB,CAAA;4FAHxB,aAAa,SAAS,MAAM,GAC5B,YAAY,EAAA,CAAA;AAElB,IAAO,0BAAP;;sEAAO,yBAAuB,CAAA;UAJnC;WAAS;MACR,SAAS,CAAC,aAAa,SAAS,MAAM,CAAC;MACvC,SAAS,CAAC,YAAY;KACvB;;;;;ACIK,IAAO,oBAAP,MAAO,kBAAgB;;;mCAAhB,mBAAgB;AAAA;iFAAhB,kBAAgB,CAAA;;EAPzB;EACA;EACA;EACA;AAAuB,EAAA,CAAA;AAIrB,IAAO,mBAAP;;sEAAO,kBAAgB,CAAA;UAT5B;WAAS;MACR,SAAS;QACP;QACA;QACA;QACA;;MAEF,cAAc,CAAC,UAAU;KAC1B;;;",
+  "names": [],
+  "debugId": "2cc21e86-fe5d-5568-90ea-0d38c33e9ed0"
+}

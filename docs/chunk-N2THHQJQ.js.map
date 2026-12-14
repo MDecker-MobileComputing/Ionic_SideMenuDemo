@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "sources": [
+    "src/app/ergebnis/ergebnis.page.ts",
+    "src/app/ergebnis/ergebnis.page.html",
+    "src/app/ergebnis/ergebnis-routing.module.ts",
+    "src/app/ergebnis/ergebnis.module.ts"
+  ],
+  "sourcesContent": [
+    "import { Component } from '@angular/core';\r\n\r\n@Component({\r\n  selector: 'app-ergebnis',\r\n  templateUrl: './ergebnis.page.html',\r\n  styleUrls: ['./ergebnis.page.scss'],\r\n  standalone: false,\r\n})\r\nexport class ErgebnisPage {}\r\n",
+    "<ion-header>\r\n  <ion-toolbar>\r\n    <ion-title>Ergebnis-Seite</ion-title>\r\n    <ion-buttons slot=\"start\">\r\n      <ion-back-button></ion-back-button>\r\n    </ion-buttons>\r\n  </ion-toolbar>\r\n</ion-header>\r\n\r\n<ion-content class=\"ion-padding\">\r\n\r\n  <ion-text color=\"secondary\">\r\n    <h1>Dies ist die Ergebnis-Seite, die nicht über das Menü angesprungen werden kann.</h1>\r\n  </ion-text>\r\n\r\n</ion-content>",
+    "import { NgModule } from '@angular/core';\r\nimport { Routes, RouterModule } from '@angular/router';\r\n\r\nimport { ErgebnisPage } from './ergebnis.page';\r\n\r\nconst routes: Routes = [\r\n  {\r\n    path: '',\r\n    component: ErgebnisPage\r\n  }\r\n];\r\n\r\n@NgModule({\r\n  imports: [RouterModule.forChild(routes)],\r\n  exports: [RouterModule],\r\n})\r\nexport class ErgebnisPageRoutingModule {}\r\n",
+    "import { NgModule } from '@angular/core';\r\nimport { CommonModule } from '@angular/common';\r\nimport { FormsModule } from '@angular/forms';\r\n\r\nimport { IonicModule } from '@ionic/angular/lazy';\r\n\r\nimport { ErgebnisPageRoutingModule } from './ergebnis-routing.module';\r\n\r\nimport { ErgebnisPage } from './ergebnis.page';\r\n\r\n@NgModule({\r\n  imports: [\r\n    CommonModule,\r\n    FormsModule,\r\n    IonicModule,\r\n    ErgebnisPageRoutingModule\r\n  ],\r\n  declarations: [ErgebnisPage]\r\n})\r\nexport class ErgebnisPageModule {}\r\n"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAQM,IAAO,gBAAP,MAAO,cAAY;;;mCAAZ,eAAY;AAAA;8EAAZ,eAAY,WAAA,CAAA,CAAA,cAAA,CAAA,GAAA,YAAA,OAAA,OAAA,IAAA,MAAA,GAAA,QAAA,CAAA,CAAA,QAAA,OAAA,GAAA,CAAA,GAAA,aAAA,GAAA,CAAA,SAAA,WAAA,CAAA,GAAA,UAAA,SAAA,sBAAA,IAAA,KAAA;AAAA,MAAA,KAAA,GAAA;ACRzB,IAAA,yBAAA,GAAA,YAAA,EAAY,GAAA,aAAA,EACG,GAAA,WAAA;AACA,IAAA,iBAAA,GAAA,gBAAA;AAAc,IAAA,uBAAA;AACzB,IAAA,yBAAA,GAAA,eAAA,CAAA;AACE,IAAA,oBAAA,GAAA,iBAAA;AACF,IAAA,uBAAA,EAAc,EACF;AAGhB,IAAA,yBAAA,GAAA,eAAA,CAAA,EAAiC,GAAA,YAAA,CAAA,EAEH,GAAA,IAAA;AACtB,IAAA,iBAAA,GAAA,sFAAA;AAA8E,IAAA,uBAAA,EAAK,EAC9E;;;ADLP,IAAO,eAAP;;sEAAO,cAAY,CAAA;UANxB;uBACW,gBAAc,YAGZ,OAAK,UAAA,qbAAA,QAAA,CAAA,4FAAA,EAAA,CAAA;;;;6EAEN,cAAY,EAAA,WAAA,gBAAA,UAAA,qCAAA,YAAA,EAAA,CAAA;AAAA,GAAA;;;AEHzB,IAAM,SAAiB;EACrB;IACE,MAAM;IACN,WAAW;;;AAQT,IAAO,6BAAP,MAAO,2BAAyB;;;mCAAzB,4BAAyB;AAAA;0FAAzB,2BAAyB,CAAA;8FAH1B,aAAa,SAAS,MAAM,GAC5B,YAAY,EAAA,CAAA;AAElB,IAAO,4BAAP;;sEAAO,2BAAyB,CAAA;UAJrC;WAAS;MACR,SAAS,CAAC,aAAa,SAAS,MAAM,CAAC;MACvC,SAAS,CAAC,YAAY;KACvB;;;;;ACIK,IAAO,sBAAP,MAAO,oBAAkB;;;mCAAlB,qBAAkB;AAAA;mFAAlB,oBAAkB,CAAA;;EAP3B;EACA;EACA;EACA;AAAyB,EAAA,CAAA;AAIvB,IAAO,qBAAP;;sEAAO,oBAAkB,CAAA;UAT9B;WAAS;MACR,SAAS;QACP;QACA;QACA;QACA;;MAEF,cAAc,CAAC,YAAY;KAC5B;;;",
+  "names": [],
+  "debugId": "dce49ff5-ca52-525e-b2da-cab45324cab3"
+}
