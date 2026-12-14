@@ -3,10 +3,12 @@ name: Ionic Angular CI
 on:
   push:
     branches: [ master ]
+  workflow_dispatch:        
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 5        
 
     steps:
     - name: Code auschecken
